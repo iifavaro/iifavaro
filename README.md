@@ -3,7 +3,7 @@
 Game Developer & Software Engineering student focused on building 2D game engines, low-level graphics utilities, and gameplay systems.
 
 - 🎮 **Focus:** Game Development, Gameplay Programming & Product Design
-- 💻 **Languages:** C#, Java (Java 21), JavaScript (ES6+), SQL
+- 💻 **Languages:** C#, Java (Java 21), JavaScript (ES6+)
 - 🌱 **Currently Learning:** Data Structures & Algorithms (LeetCode) and Custom Game Engine Architecture
 - 🌐 **Languages Spoken:** Portuguese (Native), English (TOEIC Bridge 100/100)
 
